@@ -2,7 +2,7 @@
 
 async function getConfig() {
   try {
-    const response = await fetch("/config.env.json");
+    const response = await fetch("/frontend/config.env.json");
     if (!response.ok) {
       throw new Error("Unable to load configuration file.");
     }
