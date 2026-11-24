@@ -101,7 +101,7 @@ class IndicatorCountries extends AppComponent {
               name="year" 
               value="${this.currentYear}" 
               min="1900" 
-              max="${this.currentYear}" 
+              max="2100"
               required
             >
           </div>
