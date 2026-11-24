@@ -11,7 +11,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/countries")
-@CrossOrigin("*")
+@CrossOrigin(origins = "http://localhost:5500")
 public class IndicatorController {
 
     private final IndicatorService service;
@@ -34,9 +34,9 @@ public class IndicatorController {
         return service.save(countryId, inputs);
     }
 
-    @DeleteMapping("/indicators/{id}")
-    @ResponseStatus(HttpStatus.NO_CONTENT)
-    public void deleteIndicator(@PathVariable Long id) {
-        service.delete(id);
-    }
+//    @DeleteMapping("/indicators/{id}")
+//    @ResponseStatus(HttpStatus.NO_CONTENT)
+//    public void deleteIndicator(@PathVariable Long id) {
+//        service.delete(id);
+//    }
 }
