@@ -7,21 +7,22 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.Table;
 
-@Entity
-@Table(name = "t_indicators")
+@Entity // Dit à JPA/Hibernate : "cette classe correspond à une table en base de données"
+@Table(name = "t_indicators") // Nom exact de la table SQL
 public class Indicator {
 
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    @Column(name = "id_indicator")
+    @Id // Clé primaire de la table
+    @GeneratedValue(strategy = GenerationType.IDENTITY) // La base génère l'ID toute seule (auto-incrément)
+    @Column(name = "id_indicator") // Nom de la colonne ID en BDD
     private Long id;
 
-    @Column(name = "country_id", nullable = false)
+    @Column(name = "country_id", nullable = false) // ID du pays concerné (obligatoire en BDD)
     private Long countryId;
 
-    @Column(name = "year_indicator", nullable = false)
+    @Column(name = "year_indicator", nullable = false) // Année de la mesure (obligatoire en BDD)
     private Integer year;
 
+    // Les colonnes suivantes sont optionnelles (peuvent être NULL en BDD si l'utilisateur n'a pas tout rempli)
     @Column(name = "co2_emission")
     private Double co2Emission;
 
@@ -34,10 +35,11 @@ public class Indicator {
     @Column(name = "pm2_5_exposure")
     private Double pm25Exposure;
 
+    // Constructeur vide obligatoire pour que JPA/Hibernate puisse instancier l'objet
     public Indicator() {
     }
 
-    // Getters & Setters
+    // Getters & Setters : permettent à Java/JPA de lire et modifier chaque champ proprement
     public Long getId() {
         return id;
     }
