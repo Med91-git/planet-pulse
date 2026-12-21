@@ -3,7 +3,7 @@ const API_URL = env.API_URL;
 
 export default async function getAllCountries() {
   try {
-    const response = await fetch(API_URL, {
+    const response = await fetch(API_URL + '/countries', {
       method: "GET",
       headers: {
         "Content-Type": "application/json",
@@ -13,7 +13,7 @@ export default async function getAllCountries() {
       throw new Error(`Response status: ${response.status}`);
     }
     const result = await response.json();
-    console.log(result);
+    return result;
   } catch (error) {
     console.error(error.message);
   }

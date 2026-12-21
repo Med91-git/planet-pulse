@@ -11,7 +11,7 @@ import java.util.List;
 
 @RestController // Dit à Spring : "ce fichier reçoit des requêtes HTTP et renvoie du JSON"
 @RequestMapping("/countries") // Préfixe commun à toutes les routes de ce contrôleur
-@CrossOrigin(origins = "http://localhost:5500") // Autorise ton front (sur ce port) à appeler l'API
+@CrossOrigin("*") // Autorise ton front (sur ce port) à appeler l'API
 public class IndicatorController {
 
     // Le contrôleur ne fait pas la logique métier lui-même : il délègue au service

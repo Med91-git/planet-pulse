@@ -19,7 +19,7 @@ CREATE TABLE t_countries(
    country_iso_code CHAR(2)NOT NULL, -- natural key
    country_common_name VARCHAR(50) NOT NULL,
    country_flag_url VARCHAR(255) UNIQUE NOT NULL,
-   country_area_km DECIMAL(9,2) NOT NULL,
+   country_area_km DECIMAL(10,2) NOT NULL,
    country_population INTEGER NOT NULL,
    subregion_id INTEGER NOT NULL,
    CONSTRAINT t_countries_pk PRIMARY KEY(id_country), -- primary key

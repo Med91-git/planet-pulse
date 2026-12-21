@@ -13,3 +13,6 @@ src/main/resources/application.properties
 
 # Temporary files
 HELP.md
+
+# Environnement
+.env

@@ -18,7 +18,7 @@ async function getConfig() {
 export async function getIndicatorsByCountry(countryId) {
   const config = await getConfig();
 
-  const response = await fetch(`${config.URL}/${countryId}/indicators`, {
+  const response = await fetch(`${config.API_URL}/countries/${countryId}/indicators`, {
     method: "GET",
     headers: {
       "Accept": "application/json"
@@ -38,7 +38,7 @@ export async function getIndicatorsByCountry(countryId) {
 export default async function postIndicatorCountry(countryId, payload) {
   const config = await getConfig();
 
-  const response = await fetch(`${config.URL}/${countryId}/indicators`, {
+  const response = await fetch(`${config.API_URL}/countries/${countryId}/indicators`, {
     method: "POST",
     headers: {
       "Content-Type": "application/json"
