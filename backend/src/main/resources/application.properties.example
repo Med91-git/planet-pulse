@@ -1,21 +1,15 @@
-# optional = Load this file if it exists, but don't crash the application if it's missing
 spring.config.import=optional:file:.env[.properties]
 
-spring.application.name=example
-
+spring.application.name=planetpulse-business
 server.port=8080
 
-spring.datasource.url=jdbc:postgresql://${POSTGRES_HOST:localhost}:${POSTGRES_PORT:5432}/${POSTGRES_DB:example}
+spring.datasource.url=jdbc:postgresql://${POSTGRES_HOST:localhost}:${POSTGRES_PORT:5432}/${POSTGRES_DB:planetpulse}
 spring.datasource.username=${POSTGRES_USER:postgres}
 spring.datasource.password=${POSTGRES_PASSWORD:}
 
 spring.jpa.show-sql=true
 spring.jpa.properties.hibernate.format_sql=true
-
 spring.jpa.open-in-view=false
 
-# Always run data.sql (by default, Spring only runs it for embedded DBs like H2)
 spring.sql.init.mode=always
-
-# If using JPA/Hibernate to generate tables, wait for tables to be created first
 spring.jpa.defer-datasource-initialization=true
