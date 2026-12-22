@@ -12,6 +12,7 @@
     "button": "Import Countries \uD83C\uDF0D"
   },
   "indicator": {
+    "page-title":"Country indicator",
     "title": "Add Yearly Environmental Indicators",
     "label_co2_emissions": "CO₂ emissions",
     "unit_co2_emissions": "metric tons",
