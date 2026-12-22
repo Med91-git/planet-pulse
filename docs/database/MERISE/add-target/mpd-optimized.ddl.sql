@@ -15,6 +15,6 @@ CREATE TABLE t_targets (
         UNIQUE (country_id , year_target),
         
     -- Add constraint foreign key
-    CONSTRAINT t_country_fk FOREIGN KEY(country_id) REFERENCES t_countries(country_id) 
+    CONSTRAINT t_country_fk FOREIGN KEY(country_id) REFERENCES t_countries(id_country) 
     
 );
